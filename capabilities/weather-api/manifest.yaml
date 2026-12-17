@@ -21,6 +21,7 @@ tools:
           type: number
           description: "Longitude in decimal degrees. Use together with latitude."
       required: []
+    risk: read
     recommended_policy: allow
 
 network:
